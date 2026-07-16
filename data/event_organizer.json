@@ -1,5 +1,14 @@
 {
-  "klien": [],
+  "klien": [
+    {
+      "person_id": "001",
+      "nama": "Ilham Firmansyah",
+      "telepon": "0895336900466",
+      "email": "ilhamfrafli@gmail.com",
+      "alamat": "Kp Kadu Jaya",
+      "pemesanan_ids": []
+    }
+  ],
   "vendor": [],
   "event": [],
   "pemesanan": []
